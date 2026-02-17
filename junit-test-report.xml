@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="8.494821999999694">
+<testsuite name="Chapter04\05_TextContent_GetAttribute_Test.spec.ts" timestamp="2026-02-06T10:28:50.011Z" hostname="firefox" tests="1" failures="0" skipped="0" time="4.826" errors="0">
+<testcase name="GetTextEontent and Getattribute in Playwright" classname="Chapter04\05_TextContent_GetAttribute_Test.spec.ts" time="4.826">
+<system-out>
+<![CDATA[TextContent is: ${name}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

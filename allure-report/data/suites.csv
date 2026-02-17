@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","14336","Test 1","firefox","2026-02-06","passed","2026-02-06","SanityTesting","Chapter04\04_TestReports_Test.spec.ts","",""
+"","7968","Test 2","firefox","2026-02-06","passed","2026-02-06","RegressionTesting","Chapter04\04_TestReports_Test.spec.ts","",""
+"","22045","Test 4","firefox","2026-02-06","failed","2026-02-06","RegressionTesting","Chapter04\04_TestReports_Test.spec.ts","",""
+"","17865","Test 3","firefox","2026-02-06","passed","2026-02-06","RegressionTesting","Chapter04\04_TestReports_Test.spec.ts","",""
