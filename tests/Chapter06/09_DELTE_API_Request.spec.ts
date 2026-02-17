@@ -10,7 +10,7 @@ test.use({
     baseURL: process.env.BASE_API_URL
 });
 
-test('Create DELETE API Request in Playwright & Typescript', async ({ request }) => {
+test('Create DELETE API Request in Playwright & Typescript',{ tag: ['@PlaywrightWithJenkins'] }, async ({ request }) => {
     const fname = faker.person.firstName();
     const lname = faker.person.lastName();
     const totalprice = faker.number.int({ min: 1000, max: 50000 });
